@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community & Leaderboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container flex justify-between items-center">
+            <a href="index.html" class="nav-logo">
+                <img src="WhatsApp Image 2026-06-24 at 19.24.16.jpeg" alt="Logo" onerror="this.src='https://via.placeholder.com/150x40/111827/F97316?text=LOGO'">
+            </a>
+            <div class="nav-links flex gap-1">
+                <a href="dashboard.html" class="btn btn-outline">Dashboard</a>
+                <a href="community.html" class="btn btn-outline" style="background-color: var(--secondary); border: none;">Community</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="text-gradient" style="text-align: center; margin-bottom: 2rem;">Community & Leaderboard</h1>
+        
+        <div class="flex gap-2 flex-col-mobile">
+            <!-- Global Leaderboard -->
+            <div class="card" style="flex: 1;">
+                <h3>Top Performers (Global)</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Weekly winners receive exclusive merchandise!</p>
+                
+                <div class="leaderboard-list">
+                    <div class="leaderboard-item">
+                        <span class="rank">1</span>
+                        <div class="flex items-center gap-1">
+                            <div style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #F6D365, #FDA085);"></div>
+                            <div>
+                                <strong>Alex_Hikes</strong>
+                                <div style="font-size: 0.8rem; color: var(--text-muted);">Lvl 42 • Trekking</div>
+                            </div>
+                        </div>
+                        <span style="margin-left: auto; font-weight: bold;">12,450 XP</span>
+                    </div>
+
+                    <div class="leaderboard-item">
+                        <span class="rank" style="color: #9CA3AF;">2</span>
+                        <div class="flex items-center gap-1">
+                            <div style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #84FAB0, #8FD3F4);"></div>
+                            <div>
+                                <strong>GymRat99</strong>
+                                <div style="font-size: 0.8rem; color: var(--text-muted);">Lvl 38 • Gym</div>
+                            </div>
+                        </div>
+                        <span style="margin-left: auto; font-weight: bold;">11,200 XP</span>
+                    </div>
+
+                    <div class="leaderboard-item">
+                        <span class="rank" style="color: #B45309;">3</span>
+                        <div class="flex items-center gap-1">
+                            <div style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #A18CD1, #FBC2EB);"></div>
+                            <div>
+                                <strong>BookWorm</strong>
+                                <div style="font-size: 0.8rem; color: var(--text-muted);">Lvl 35 • Reading</div>
+                            </div>
+                        </div>
+                        <span style="margin-left: auto; font-weight: bold;">10,800 XP</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Matched Users & Groups -->
+            <div class="card" style="flex: 1;">
+                <h3>Your Community Matches</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Based on your interests: Gym, Reading.</p>
+
+                <div class="task-list">
+                    <div class="task-item card" style="background-color: var(--bg-dark); padding: 1rem;">
+                        <div class="flex items-center gap-1">
+                            <div style="width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, #ff9a9e, #fecfef);"></div>
+                            <div>
+                                <strong>Local Lifting Squad</strong>
+                                <p style="font-size: 0.8rem; color: var(--text-muted);">3 members • 2km away</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline" style="padding: 0.5rem 1rem;">Join</button>
+                    </div>
+
+                    <div class="task-item card" style="background-color: var(--bg-dark); padding: 1rem;">
+                        <div class="flex items-center gap-1">
+                            <div style="width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, #a18cd1, #fbc2eb);"></div>
+                            <div>
+                                <strong>Sci-Fi Book Club</strong>
+                                <p style="font-size: 0.8rem; color: var(--text-muted);">12 members • Online</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline" style="padding: 0.5rem 1rem;">Join</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
